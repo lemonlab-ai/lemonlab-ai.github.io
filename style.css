@@ -12,3 +12,9 @@ aside{font-size:12px;color:#686959;padding:0 0 34px;border-bottom:1px solid #cbc
 #essay{grid-template-columns:4fr 6fr;padding:54px 0}.articles a{display:grid;grid-template-columns:50px 1fr 18px;align-items:center;gap:10px;padding:17px 0;border-bottom:1px solid #dbdacd}
 footer{border-top:1px solid #cbc9b8;border-bottom:0;font-size:13px}
 @media(max-width:760px){body{font-size:16px}section,#essay{grid-template-columns:1fr;gap:22px;padding:36px 0}nav{gap:12px}nav,.articles small{font-size:12px}.logo{font-size:21px}h1{margin:12px 0;line-height:1.25}p{margin:10px 0}.study img{width:62%}.articles a{grid-template-columns:36px 1fr 16px;gap:6px}footer{flex-wrap:wrap}}
+/* subpages and site navigation */
+header{flex-wrap:wrap;gap:8px 32px}header nav{flex-wrap:wrap;justify-content:flex-start;gap:4px 24px}header nav a{padding:4px 0}[aria-current=page]{border-bottom:1px solid}
+.page{padding:56px 0 88px;min-height:62vh}.page h1{font-size:clamp(30px,4vw,46px);margin:0 0 18px}.page .lead{font-size:19px;margin-bottom:36px}.page .articles{max-width:760px}
+.works a{align-items:start}.works .t{font-size:21px}.works em{display:block;font:15px/1.9 system-ui,sans-serif;color:#686959}
+:focus-visible{outline:2px solid #995329;outline-offset:3px}
+@media(max-width:760px){header nav{gap:2px 18px}.page{padding:32px 0 56px}.page .lead{font-size:17px}}
